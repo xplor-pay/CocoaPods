@@ -37,8 +37,6 @@ Pod::Spec.new do |s|
     s.resource = 'ClearentIdtechIOSFrameworkPod/ClearentIdtechMessages.bundle'
     
     s.requires_arc = true
-    
-    s.dependency "CocoaLumberjack", "~> 3.10"
 
     s.pod_target_xcconfig = {
         'DEFINES_MODULE' => 'YES',
